@@ -1,0 +1,6 @@
+[
+  {"issuer":"Rift Stationery","invoice_number":"RS-071","currency":"ETB","amount":"115.00","tax":15,"lines":[{"quantity":4,"unit_price":25}]},
+  {"issuer":"North Tools","invoice_number":"NT-102","currency":"USD","amount":54,"lines":[]},
+  {"issuer":"Lake Paper","invoice_number":"LP-403","currency":"ETB","amount":120,"lines":[{"quantity":3,"unit_price":30,"amount":100}]},
+  {"issuer":"North Tools","invoice_number":"NT-102","currency":"USD","amount":54,"lines":[{"amount":54}]}
+]
